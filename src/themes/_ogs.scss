@@ -1,0 +1,7 @@
+@use "../palettes/petrol" as *;
+@use "../palettes/orange" as *;
+@use "../palettes/gray" as *;
+
+$primary: $petrol-palette;
+$secondary: $orange-palette;
+$tertiary: $gray-palette;
