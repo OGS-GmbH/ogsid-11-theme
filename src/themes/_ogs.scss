@@ -1,7 +1,7 @@
-@use "../palettes/petrol" as *;
+@use "../palettes/cyan" as *;
 @use "../palettes/orange" as *;
 @use "../palettes/gray" as *;
 
-$primary: $petrol-palette;
+$primary: $cyan-palette;
 $secondary: $orange-palette;
 $tertiary: $gray-palette;
